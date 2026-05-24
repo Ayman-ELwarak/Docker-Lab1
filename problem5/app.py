@@ -1,0 +1,1 @@
+print("Hello from Python simple app containerized successfully!")
